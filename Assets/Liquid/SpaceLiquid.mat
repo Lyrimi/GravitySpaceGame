@@ -67,7 +67,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Edge: 0.5
+    - _Edge: 0.70710677
     - _EnableExternalAlpha: 0
     - _OutLineThickness: 0.2
     - _QueueControl: 0
