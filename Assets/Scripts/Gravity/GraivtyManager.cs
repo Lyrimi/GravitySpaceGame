@@ -1,29 +1,85 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class GavityManager : MonoBehaviour
 {
-    InputAction PointAction;
+
+    InputAction JumpAction;
 
     [SerializeField] private float GravityStrength;
+
+    [SerializeField] private GravityChanger gravityChanger;
+    [SerializeField] private GravityDisabler gravityDisabler;
+
+    [SerializeField] private bool togleButton;
+    private bool isEnabled = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        PointAction = InputSystem.actions.FindAction("Point");
+        JumpAction = InputSystem.actions.FindAction("Jump");
+
+        JumpAction.performed += OnJumpStart;
+        JumpAction.canceled += OnJumpStop;
+
+        gravityChanger.gameObject.SetActive(false);
+
+    }
+
+    void OnDestroy()
+    {
+        JumpAction.performed -= OnJumpStart;
+        JumpAction.canceled -= OnJumpStop;
     }
 
     // Update is called once per frame
     void Update()
     {
-        // Updates the graivty
 
-        Vector2 point = PointAction.ReadValue<Vector2>();
+    }
 
-        Vector2 ScreenPoint = Camera.main.ScreenToWorldPoint(point);
+    void OnJumpStart(InputAction.CallbackContext callbackContext)
+    {
+        if (togleButton)
+        {
+            if (isEnabled)
+            {
+                isEnabled = !isEnabled;
+                StopChangeGravity();
+            }
+            else
+            {
+                isEnabled = !isEnabled;
+                StartChangeGravity();
+            }
+            return;
+        }
 
-        Vector2 Gravity = ScreenPoint.normalized;
+        StartChangeGravity();
+    }
 
-        Physics2D.gravity = Gravity * GravityStrength;
+    void OnJumpStop(InputAction.CallbackContext callbackContext)
+    {
+        if (togleButton)
+        {
+            return;
+        }
+        StopChangeGravity();
+    }
+
+    void StartChangeGravity()
+    {
+        gravityChanger.gameObject.SetActive(true);
+        gravityDisabler.DisableGravity();
+    }
+
+    void StopChangeGravity()
+    {
+        gravityDisabler.EnableGravity();
+        Vector2 dir = gravityChanger.CurrentDirection.Direction;
+        Physics2D.gravity = dir * GravityStrength;
+        gravityChanger.gameObject.SetActive(false);
     }
 }

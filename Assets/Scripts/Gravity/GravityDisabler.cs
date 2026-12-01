@@ -43,7 +43,7 @@ public class GravityDisabler : MonoBehaviour
         }
     }
 
-    void DisableGravity()
+    public void DisableGravity()
     {
         foreach (var rb in bRbs)
         {
@@ -52,7 +52,7 @@ public class GravityDisabler : MonoBehaviour
         gravityDisabled = true;
     }
 
-    void EnableGravity()
+    public void EnableGravity()
     {
         foreach (var rb in bRbs)
         {
