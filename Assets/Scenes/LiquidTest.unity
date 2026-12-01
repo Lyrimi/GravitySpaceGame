@@ -131,10 +131,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (8)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.02
@@ -197,10 +193,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (46)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.14999992
@@ -263,10 +255,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (47)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.14999992
@@ -329,10 +317,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (50)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.01
@@ -395,10 +379,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (25)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.4699999
@@ -461,10 +441,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (5)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.13
@@ -527,10 +503,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (28)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.0800002
@@ -593,10 +565,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (73)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.4099998
@@ -659,10 +627,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (43)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.16000003
@@ -829,10 +793,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (17)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.3599999
@@ -895,10 +855,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (10)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.76
@@ -961,10 +917,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (66)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.12999988
@@ -1027,10 +979,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (45)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.19
@@ -1093,10 +1041,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (72)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.06999993
@@ -1159,10 +1103,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (70)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.0999999
@@ -1225,10 +1165,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (62)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.06999993
@@ -1291,10 +1227,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (34)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.3299999
@@ -1357,10 +1289,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (13)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.40999997
@@ -1423,10 +1351,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (23)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.29999995
@@ -1489,10 +1413,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.79
@@ -1555,10 +1475,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (32)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.22
@@ -1758,10 +1674,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (79)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.1599998
@@ -1961,10 +1873,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (54)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.16
@@ -2027,10 +1935,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (68)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.21
@@ -2093,10 +1997,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (35)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.3299999
@@ -2159,10 +2059,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (40)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.050000012
@@ -2297,10 +2193,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.73
@@ -2363,10 +2255,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (71)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.0999999
@@ -2429,10 +2317,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (77)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.27
@@ -2495,10 +2379,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (18)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.6200001
@@ -2561,10 +2441,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (12)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.45000005
@@ -2627,10 +2503,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (63)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.99
@@ -2693,10 +2565,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (69)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.24000001
@@ -2759,10 +2627,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.1
@@ -2825,10 +2689,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (59)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.03999996
@@ -2891,10 +2751,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (7)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.04
@@ -2957,10 +2813,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (9)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.6200001
@@ -3023,10 +2875,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (30)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.56
@@ -3139,10 +2987,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (36)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.25
@@ -3205,10 +3049,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (51)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.43999997
@@ -3271,10 +3111,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (4)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.92999995
@@ -3337,10 +3173,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (67)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.21
@@ -3403,10 +3235,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (6)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.2099998
@@ -3469,10 +3297,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (56)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8200002
@@ -3535,10 +3359,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (24)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.6099999
@@ -3601,10 +3421,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (52)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.8999999
@@ -3794,10 +3610,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (58)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.03999996
@@ -4015,10 +3827,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (31)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.22
@@ -4081,10 +3889,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (74)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.4099998
@@ -4147,10 +3951,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (78)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.82000005
@@ -4348,10 +4148,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (38)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.91
@@ -4486,10 +4282,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (22)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.40999997
@@ -4552,10 +4344,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (20)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8699999
@@ -4618,10 +4406,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (53)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.8999999
@@ -4684,10 +4468,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (55)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8200002
@@ -4750,10 +4530,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (11)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.8699999
@@ -4944,10 +4720,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (29)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.0800002
@@ -5010,10 +4782,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (16)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.4699999
@@ -5076,10 +4844,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (37)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.91
@@ -5245,10 +5009,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (21)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.45000005
@@ -5311,10 +5071,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (76)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.27
@@ -5377,10 +5133,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (75)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.93
@@ -5443,10 +5195,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (61)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.06999993
@@ -5509,10 +5257,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (49)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.01
@@ -5575,10 +5319,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (26)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.3599999
@@ -5641,10 +5381,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (57)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.3
@@ -5707,10 +5443,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (42)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5
@@ -5773,10 +5505,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (65)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.34999996
@@ -5931,10 +5659,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (19)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.76
@@ -5997,10 +5721,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (48)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.32999998
@@ -6063,10 +5783,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (80)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.1599998
@@ -6129,10 +5845,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (64)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.34999996
@@ -6195,10 +5907,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (33)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.6699998
@@ -6261,10 +5969,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (15)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.6099999
@@ -6327,10 +6031,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (60)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.4099998
@@ -6393,10 +6093,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (44)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.16000003
@@ -6562,10 +6258,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (39)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.3899999
@@ -6628,10 +6320,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (14)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.29999995
@@ -6694,10 +6382,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (27)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.42
@@ -6760,10 +6444,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle (41)
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.050000012
@@ -6826,10 +6506,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle
       objectReference: {fileID: 0}
-    - target: {fileID: 6375835960205681897, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -4149378675315804303, guid: 1958f2e41cc0d9a4687cd448ec3ec892, type: 3}
     - target: {fileID: 7680389324480114056, guid: b276ce5c29282a7459d1226cf9acc785, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.96
