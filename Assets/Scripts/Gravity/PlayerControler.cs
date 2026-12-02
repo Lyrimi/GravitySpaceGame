@@ -10,6 +10,15 @@ public class PlayerControler : MonoBehaviour
     [SerializeField] private float maxSpeed = 3;
     InputAction moveAction;
     Rigidbody2D rb;
+
+    Vector2 GraivtyRight
+    {
+        get
+        {
+            Vector2 gravNormal = Physics2D.gravity.normalized;
+            return new(-gravNormal.y, gravNormal.x);
+        }
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -27,15 +36,32 @@ public class PlayerControler : MonoBehaviour
     {
         Vector2 dir = moveAction.ReadValue<Vector2>();
 
-        Vector2 moveVec = dir.x * transform.right * speed;
-
         Vector2 GravityDir = Physics2D.gravity.normalized;
-        Vector2 grav = rb.linearVelocity * GravityDir * Mathf.Sign(GravityDir.x) * Mathf.Sign(GravityDir.y);
 
-        print($"{grav} | {GravityDir}");
+        Vector2 moveVec = Vector2.zero;
 
-        moveVec += grav;
+        if (GravityDir.x != 0 && GravityDir.y != 0)
+        {
+            moveVec = dir.x * GraivtyRight * speed * -Mathf.Sign(GravityDir.y);
+        }
+        else
+        {
+            moveVec = dir.x * GraivtyRight * speed * Mathf.Sign(GravityDir.x) * Mathf.Sign(GravityDir.y) * -1;
+        }
 
-        rb.linearVelocity = moveVec;
+        rb.AddForce(moveVec);
+
+        Vector2 grav = Vector2.Dot(rb.linearVelocity, GravityDir) * GravityDir;
+
+        Vector2 movementVector = rb.linearVelocity - grav;
+
+        movementVector = Vector2.ClampMagnitude(movementVector, maxSpeed);
+
+
+        // print($"{grav} | {GravityDir}");
+
+        // moveVec += grav;
+
+        rb.linearVelocity = movementVector + grav;
     }
 }

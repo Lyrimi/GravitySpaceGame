@@ -6,23 +6,27 @@ using UnityEngine.InputSystem;
 public class GavityManager : MonoBehaviour
 {
 
-    InputAction JumpAction;
+    private InputAction jumpAction;
 
-    [SerializeField] private float GravityStrength;
+    [SerializeField] private PlayerControler playerControler;
+
+    [SerializeField] private float gravityStrength;
 
     [SerializeField] private GravityChanger gravityChanger;
     [SerializeField] private GravityDisabler gravityDisabler;
 
-    [SerializeField] private bool togleButton;
+    [SerializeField] private bool toggleButton;
+
+
     private bool isEnabled = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        JumpAction = InputSystem.actions.FindAction("Jump");
+        jumpAction = InputSystem.actions.FindAction("Jump");
 
-        JumpAction.performed += OnJumpStart;
-        JumpAction.canceled += OnJumpStop;
+        jumpAction.performed += OnJumpStart;
+        jumpAction.canceled += OnJumpStop;
 
         gravityChanger.gameObject.SetActive(false);
 
@@ -30,8 +34,8 @@ public class GavityManager : MonoBehaviour
 
     void OnDestroy()
     {
-        JumpAction.performed -= OnJumpStart;
-        JumpAction.canceled -= OnJumpStop;
+        jumpAction.performed -= OnJumpStart;
+        jumpAction.canceled -= OnJumpStop;
     }
 
     // Update is called once per frame
@@ -42,7 +46,7 @@ public class GavityManager : MonoBehaviour
 
     void OnJumpStart(InputAction.CallbackContext callbackContext)
     {
-        if (togleButton)
+        if (toggleButton)
         {
             if (isEnabled)
             {
@@ -62,7 +66,7 @@ public class GavityManager : MonoBehaviour
 
     void OnJumpStop(InputAction.CallbackContext callbackContext)
     {
-        if (togleButton)
+        if (toggleButton)
         {
             return;
         }
@@ -71,15 +75,21 @@ public class GavityManager : MonoBehaviour
 
     void StartChangeGravity()
     {
+        playerControler.enabled = false;
+        Time.timeScale = 0.1f;
         gravityChanger.gameObject.SetActive(true);
         gravityDisabler.DisableGravity();
     }
 
     void StopChangeGravity()
     {
+        Time.timeScale = 1f;
+        playerControler.enabled = true;
         gravityDisabler.EnableGravity();
         Vector2 dir = gravityChanger.CurrentDirection.Direction;
-        Physics2D.gravity = dir * GravityStrength;
+        Physics2D.gravity = dir * gravityStrength;
         gravityChanger.gameObject.SetActive(false);
+
+        playerControler.transform.up = dir * -1;
     }
 }
