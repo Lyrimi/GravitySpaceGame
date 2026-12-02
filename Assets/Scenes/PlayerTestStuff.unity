@@ -3805,7 +3805,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 377f0967afbe2484fa55b7d79387e43c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerControler
-  speed: 54
+  acceleration: 60
   maxSpeed: 3
 --- !u!1001 &489247928
 PrefabInstance:
@@ -10113,10 +10113,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 56c74e6e6c6e5844c9bd019874a05d01, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  target: {fileID: 458381890}
-  strength: 64
-  gotransform: 1
-  gorotate: 0
+  target: {fileID: 458381894}
+  smoothTime: 0.1
 --- !u!1001 &1244425303
 PrefabInstance:
   m_ObjectHideFlags: 0
