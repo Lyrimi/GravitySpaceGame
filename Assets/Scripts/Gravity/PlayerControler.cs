@@ -6,7 +6,8 @@ public class PlayerControler : MonoBehaviour
 {
     [SerializeField] private float acceleration = 60;
     [SerializeField] private float maxSpeed = 3;
-    InputAction moveAction;
+	[SerializeField] private float friction = 1;
+	InputAction moveAction;
     Rigidbody2D rb;
 
     Vector2 GravityRight
@@ -58,13 +59,21 @@ public class PlayerControler : MonoBehaviour
                 accel = acceleration;
             }
 
-			rb.AddForce(moveVec*accel, ForceMode2D.Force);
+            moveVec *= accel*Time.deltaTime;
+
+            movementVector += moveVec;
 		}
 
-		// print($"{grav} | {GravityDir}");
+        if (movementVector != Vector2.zero && true)
+		{
+            float direction = Mathf.Sign(Vector2.Dot(movementVector, GravityRight));
+            movementVector -= direction*friction*Time.deltaTime*GravityRight;
+            if (Mathf.Sign(Vector2.Dot(movementVector, GravityRight)) != direction)
+            {
+                movementVector = Vector2.zero;
+            }
+		}
 
-		// moveVec += grav;
-
-		rb.linearVelocity = movementVector + grav;
+        rb.linearVelocity = grav + movementVector;
     }
 }
