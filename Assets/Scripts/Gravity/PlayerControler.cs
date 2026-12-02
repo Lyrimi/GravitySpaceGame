@@ -1,17 +1,15 @@
-using System.Numerics;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Vector2 = UnityEngine.Vector2;
 
 public class PlayerControler : MonoBehaviour
 {
-    [SerializeField] private float speed;
+    [SerializeField] private float acceleration = 60;
     [SerializeField] private float maxSpeed = 3;
     InputAction moveAction;
     Rigidbody2D rb;
 
-    Vector2 GraivtyRight
+    Vector2 GravityRight
     {
         get
         {
@@ -26,42 +24,47 @@ public class PlayerControler : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
-
     void FixedUpdate()
     {
         Vector2 dir = moveAction.ReadValue<Vector2>();
 
-        Vector2 GravityDir = Physics2D.gravity.normalized;
+        Vector2 gravityDir = Physics2D.gravity.normalized;
 
         Vector2 moveVec = Vector2.zero;
 
-        if (GravityDir.x != 0 && GravityDir.y != 0)
+        if (gravityDir.x != 0 && gravityDir.y != 0)
         {
-            moveVec = dir.x * GraivtyRight * speed * -Mathf.Sign(GravityDir.y);
+            moveVec = dir.x * -Mathf.Sign(gravityDir.y) * GravityRight;
         }
         else
         {
-            moveVec = dir.x * GraivtyRight * speed * Mathf.Sign(GravityDir.x) * Mathf.Sign(GravityDir.y) * -1;
+            moveVec = dir.x * Mathf.Sign(gravityDir.x) * Mathf.Sign(gravityDir.y) * -1 * GravityRight;
         }
 
-        rb.AddForce(moveVec);
-
-        Vector2 grav = Vector2.Dot(rb.linearVelocity, GravityDir) * GravityDir;
+        Vector2 grav = Vector2.Dot(rb.linearVelocity, gravityDir) * gravityDir;
 
         Vector2 movementVector = rb.linearVelocity - grav;
 
-        movementVector = Vector2.ClampMagnitude(movementVector, maxSpeed);
+		if (moveVec != Vector2.zero)
+        {
+            float magnitude = movementVector.magnitude;
+            float accel;
+            if (magnitude > 0)
+            {
+                accel = Mathf.Lerp(acceleration, 0, magnitude*Mathf.Sign(Vector2.Dot(moveVec, movementVector))/maxSpeed);
+			}
+            else
+            {
+                accel = acceleration;
+            }
 
+			rb.AddForce(moveVec*accel, ForceMode2D.Force);
+		}
 
-        // print($"{grav} | {GravityDir}");
+		// print($"{grav} | {GravityDir}");
 
-        // moveVec += grav;
+		// moveVec += grav;
 
-        rb.linearVelocity = movementVector + grav;
+		rb.linearVelocity = movementVector + grav;
     }
 }
