@@ -45,26 +45,26 @@ public class PlayerControler : MonoBehaviour
 
         Vector2 movementVector = rb.linearVelocity - grav;
 
-		if (moveVec != Vector2.zero)
+        if (moveVec != Vector2.zero)
         {
             float magnitude = movementVector.magnitude;
             float accel;
             if (magnitude > 0)
             {
-                accel = Mathf.Lerp(acceleration, 0, magnitude*Mathf.Sign(Vector2.Dot(moveVec, movementVector))/maxSpeed);
-			}
+                accel = Mathf.Lerp(acceleration, 0, magnitude * Mathf.Sign(Vector2.Dot(moveVec, movementVector)) / maxSpeed);
+            }
             else
             {
                 accel = acceleration;
             }
 
-			rb.AddForce(moveVec*accel, ForceMode2D.Force);
-		}
+            rb.AddForce(moveVec * accel, ForceMode2D.Force);
+        }
 
-		// print($"{grav} | {GravityDir}");
+        // print($"{grav} | {GravityDir}");
 
-		// moveVec += grav;
+        // moveVec += grav;
 
-		rb.linearVelocity = movementVector + grav;
+        rb.linearVelocity = movementVector + grav;
     }
 }
