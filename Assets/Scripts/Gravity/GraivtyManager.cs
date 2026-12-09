@@ -89,7 +89,5 @@ public class GavityManager : MonoBehaviour
         Vector2 dir = gravityChanger.CurrentDirection.Direction;
         Physics2D.gravity = dir * gravityStrength;
         gravityChanger.gameObject.SetActive(false);
-
-        playerControler.transform.up = dir * -1;
     }
 }

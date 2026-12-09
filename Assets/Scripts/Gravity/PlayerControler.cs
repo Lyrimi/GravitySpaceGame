@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Vector2 = UnityEngine.Vector2;
@@ -24,8 +25,30 @@ public class PlayerControler : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
+    [SerializeField] private float rotationSpeed;
+
+    void Update()
+    {
+
+    }
+
+    void Rotate()
+    {
+        Vector3 Target = (Vector3)(Physics2D.gravity.normalized * -1);
+        Target.z = 0;
+
+        float SignedAngle = Vector2.SignedAngle(Target, transform.up);
+
+        float AngleStep = Mathf.MoveTowardsAngle(0, SignedAngle, rotationSpeed * Time.deltaTime);
+
+        transform.Rotate(new(0, 0, -AngleStep));
+
+        //transform.up = Vector3.RotateTowards(transform.up, Target, rotationSpeed * Time.deltaTime * Mathf.Deg2Rad, 0);
+    }
+
     void FixedUpdate()
     {
+        Rotate();
         Vector2 dir = moveAction.ReadValue<Vector2>();
 
         Vector2 gravityDir = Physics2D.gravity.normalized;
