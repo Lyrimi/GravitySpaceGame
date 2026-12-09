@@ -2,7 +2,7 @@ using UnityEngine;
 
 public abstract class Signal : MonoBehaviour
 {
-    [SerializeField] Activatable[] objs;
+    [SerializeField] Reciver[] objs;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected void SendSignals(bool active)
     {
