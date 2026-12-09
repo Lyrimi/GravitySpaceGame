@@ -67,21 +67,6 @@ public class Button : Signal
     {
         Vector3 difVec = newPos - transform.position;
         rb.MovePosition(newPos);
-
-        ColliderArray2D array = collider2D.GetContactColliders(contactFilter2D);
-
-        foreach (var item in array)
-        {
-            Rigidbody2D otherRb = item.gameObject.GetComponent<Rigidbody2D>();
-            if (otherRb)
-            {
-                Vector3 movedPos = item.transform.position + difVec;
-                item.transform.position = movedPos;
-
-            }
-        }
-
-        array.Dispose();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
