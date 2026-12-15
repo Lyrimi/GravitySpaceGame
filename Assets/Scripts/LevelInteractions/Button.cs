@@ -72,6 +72,12 @@ public class Button : Signal
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void OnCollisionStay2D(Collision2D collision)
     {
-        framePressCount = pressMommentum;
+        foreach (var item in collision.contacts)
+        {
+            if (Vector2.Dot(-item.normal.normalized, transform.up.normalized) > 0.8f)
+            {
+                framePressCount = pressMommentum;
+            }
+        }
     }
 }
