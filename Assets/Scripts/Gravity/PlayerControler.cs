@@ -1,13 +1,13 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Vector2 = UnityEngine.Vector2;
 
 public class PlayerControler : MonoBehaviour
 {
-    [SerializeField] private float acceleration = 60;
-    [SerializeField] private float maxSpeed = 3;
-    InputAction moveAction;
+    [SerializeField] private float acceleration = 120;
+    [SerializeField] private float maxSpeed = 6;
+    [SerializeField] private float friction = 24;
+	InputAction moveAction;
     Rigidbody2D rb;
 
     Vector2 GravityRight
@@ -26,11 +26,6 @@ public class PlayerControler : MonoBehaviour
     }
 
     [SerializeField] private float rotationSpeed;
-
-    void Update()
-    {
-
-    }
 
     void Rotate()
     {
@@ -79,15 +74,27 @@ public class PlayerControler : MonoBehaviour
             else
             {
                 accel = acceleration;
-            }
+			}
 
-            rb.AddForce(moveVec * accel, ForceMode2D.Force);
-        }
+			moveVec *= accel*Time.deltaTime;
 
-        // print($"{grav} | {GravityDir}");
+			movementVector += moveVec;
+		}
 
-        // moveVec += grav;
+		if (movementVector != Vector2.zero && true)
+        {
+			float direction = Mathf.Sign(Vector2.Dot(movementVector, GravityRight));
+			movementVector -= direction*friction*Time.deltaTime*GravityRight;
+			if (Mathf.Sign(Vector2.Dot(movementVector, GravityRight)) != direction)
+            {
+				movementVector = Vector2.zero;
+			}
+		}
 
-        rb.linearVelocity = movementVector + grav;
+		// print($"{grav} | {GravityDir}");
+
+		// moveVec += grav;
+
+		rb.linearVelocity = movementVector + grav;
     }
 }
