@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Vector2 = UnityEngine.Vector2;
@@ -7,8 +8,13 @@ public class PlayerControler : MonoBehaviour
     [SerializeField] private float acceleration = 120;
     [SerializeField] private float maxSpeed = 6;
     [SerializeField] private float friction = 24;
+	[SerializeField] private float rotationSpeed;
+	[SerializeField] private float minSlopeSine = .5f;
 	InputAction moveAction;
     Rigidbody2D rb;
+
+    bool onGroundCached;
+    bool onGroundChecked;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,8 +22,6 @@ public class PlayerControler : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Move");
         rb = GetComponent<Rigidbody2D>();
     }
-
-    [SerializeField] private float rotationSpeed;
 
     void Rotate()
     {
@@ -35,6 +39,8 @@ public class PlayerControler : MonoBehaviour
 
     void FixedUpdate()
     {
+        onGroundChecked = false;
+
         Rotate();
         Vector2 dir = moveAction.ReadValue<Vector2>();
 
@@ -73,7 +79,7 @@ public class PlayerControler : MonoBehaviour
 			movementVector += moveVec;
 		}
 
-		if (movementVector != Vector2.zero && true)
+		if (movementVector != Vector2.zero && OnGroundCached())
         {
 			float direction = Mathf.Sign(Vector2.Dot(movementVector, GavityManager.GravityRight));
 			movementVector -= direction*friction*Time.deltaTime*GavityManager.GravityRight;
@@ -89,4 +95,33 @@ public class PlayerControler : MonoBehaviour
 
 		rb.linearVelocity = movementVector + grav;
     }
+
+    List<ContactPoint2D> contacts = new();
+
+    bool OnGroundCached()
+    {
+        if (onGroundChecked)
+        {
+            return onGroundCached;
+        }
+        else
+		{
+            onGroundCached = OnGround();
+			onGroundChecked = true;
+			return onGroundCached;
+        }
+    }
+
+    public bool OnGround()
+    {
+		rb.GetContacts(contacts);
+		foreach (ContactPoint2D contact in contacts)
+		{
+			if (-Vector2.Dot(contact.normal, GavityManager.GravityDir) >= minSlopeSine)
+			{
+				return true;
+			}
+		}
+        return false;
+	}
 }
