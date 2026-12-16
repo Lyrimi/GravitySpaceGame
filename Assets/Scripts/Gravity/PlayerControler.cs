@@ -10,14 +10,6 @@ public class PlayerControler : MonoBehaviour
 	InputAction moveAction;
     Rigidbody2D rb;
 
-    Vector2 GravityRight
-    {
-        get
-        {
-            Vector2 gravNormal = Physics2D.gravity.normalized;
-            return new(-gravNormal.y, gravNormal.x);
-        }
-    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -52,11 +44,11 @@ public class PlayerControler : MonoBehaviour
 
         if (gravityDir.x != 0 && gravityDir.y != 0)
         {
-            moveVec = dir.x * -Mathf.Sign(gravityDir.y) * GravityRight;
+            moveVec = dir.x * -Mathf.Sign(gravityDir.y) * GavityManager.GravityRight;
         }
         else
         {
-            moveVec = dir.x * Mathf.Sign(gravityDir.x) * Mathf.Sign(gravityDir.y) * -1 * GravityRight;
+            moveVec = dir.x * Mathf.Sign(gravityDir.x) * Mathf.Sign(gravityDir.y) * -1 * GavityManager.GravityRight;
         }
 
         Vector2 grav = Vector2.Dot(rb.linearVelocity, gravityDir) * gravityDir;
@@ -83,9 +75,9 @@ public class PlayerControler : MonoBehaviour
 
 		if (movementVector != Vector2.zero && true)
         {
-			float direction = Mathf.Sign(Vector2.Dot(movementVector, GravityRight));
-			movementVector -= direction*friction*Time.deltaTime*GravityRight;
-			if (Mathf.Sign(Vector2.Dot(movementVector, GravityRight)) != direction)
+			float direction = Mathf.Sign(Vector2.Dot(movementVector, GavityManager.GravityRight));
+			movementVector -= direction*friction*Time.deltaTime*GavityManager.GravityRight;
+			if (Mathf.Sign(Vector2.Dot(movementVector, GavityManager.GravityRight)) != direction)
             {
 				movementVector = Vector2.zero;
 			}
