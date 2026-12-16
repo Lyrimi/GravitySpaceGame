@@ -1,23 +1,15 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Vector2 = UnityEngine.Vector2;
 
 public class PlayerControler : MonoBehaviour
 {
-    [SerializeField] private float acceleration = 60;
-    [SerializeField] private float maxSpeed = 3;
-    InputAction moveAction;
+    [SerializeField] private float acceleration = 120;
+    [SerializeField] private float maxSpeed = 6;
+    [SerializeField] private float friction = 24;
+	InputAction moveAction;
     Rigidbody2D rb;
 
-    Vector2 GravityRight
-    {
-        get
-        {
-            Vector2 gravNormal = Physics2D.gravity.normalized;
-            return new(-gravNormal.y, gravNormal.x);
-        }
-    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -27,21 +19,16 @@ public class PlayerControler : MonoBehaviour
 
     [SerializeField] private float rotationSpeed;
 
-    void Update()
-    {
-
-    }
-
     void Rotate()
     {
-        Vector3 Target = (Vector3)(Physics2D.gravity.normalized * -1);
-        Target.z = 0;
+        Vector3 target = (Vector3)(Physics2D.gravity.normalized * -1);
+        target.z = 0;
 
-        float SignedAngle = Vector2.SignedAngle(Target, transform.up);
+        float signedAngle = Vector2.SignedAngle(target, transform.up);
 
-        float AngleStep = Mathf.MoveTowardsAngle(0, SignedAngle, rotationSpeed * Time.deltaTime);
+        float angleStep = Mathf.MoveTowardsAngle(0, signedAngle, rotationSpeed * Time.deltaTime);
 
-        transform.Rotate(new(0, 0, -AngleStep));
+        transform.Rotate(new(0, 0, -angleStep));
 
         //transform.up = Vector3.RotateTowards(transform.up, Target, rotationSpeed * Time.deltaTime * Mathf.Deg2Rad, 0);
     }
@@ -57,11 +44,11 @@ public class PlayerControler : MonoBehaviour
 
         if (gravityDir.x != 0 && gravityDir.y != 0)
         {
-            moveVec = dir.x * -Mathf.Sign(gravityDir.y) * GravityRight;
+            moveVec = dir.x * -Mathf.Sign(gravityDir.y) * GavityManager.GravityRight;
         }
         else
         {
-            moveVec = dir.x * Mathf.Sign(gravityDir.x) * Mathf.Sign(gravityDir.y) * -1 * GravityRight;
+            moveVec = dir.x * Mathf.Sign(gravityDir.x) * Mathf.Sign(gravityDir.y) * -1 * GavityManager.GravityRight;
         }
 
         Vector2 grav = Vector2.Dot(rb.linearVelocity, gravityDir) * gravityDir;
@@ -79,15 +66,27 @@ public class PlayerControler : MonoBehaviour
             else
             {
                 accel = acceleration;
-            }
+			}
 
-            rb.AddForce(moveVec * accel, ForceMode2D.Force);
-        }
+			moveVec *= accel*Time.deltaTime;
 
-        // print($"{grav} | {GravityDir}");
+			movementVector += moveVec;
+		}
 
-        // moveVec += grav;
+		if (movementVector != Vector2.zero && true)
+        {
+			float direction = Mathf.Sign(Vector2.Dot(movementVector, GavityManager.GravityRight));
+			movementVector -= direction*friction*Time.deltaTime*GavityManager.GravityRight;
+			if (Mathf.Sign(Vector2.Dot(movementVector, GavityManager.GravityRight)) != direction)
+            {
+				movementVector = Vector2.zero;
+			}
+		}
 
-        rb.linearVelocity = movementVector + grav;
+		// print($"{grav} | {GravityDir}");
+
+		// moveVec += grav;
+
+		rb.linearVelocity = movementVector + grav;
     }
 }

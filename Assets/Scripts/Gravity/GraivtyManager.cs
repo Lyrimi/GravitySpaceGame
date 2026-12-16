@@ -1,10 +1,9 @@
-using System;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class GavityManager : MonoBehaviour
 {
+    public static Vector2 GravityRight { get; private set; }
 
     private InputAction jumpAction;
 
@@ -20,8 +19,14 @@ public class GavityManager : MonoBehaviour
 
     private bool isEnabled = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+	void Awake()
+    {
+		Vector2 gravNormal = Physics2D.gravity.normalized;
+		GravityRight = new(-gravNormal.y, gravNormal.x);
+	}
+
+	// Start is called once before the first execution of Update after the MonoBehaviour is created
+	void Start()
     {
         jumpAction = InputSystem.actions.FindAction("Jump");
 
@@ -36,12 +41,6 @@ public class GavityManager : MonoBehaviour
     {
         jumpAction.performed -= OnJumpStart;
         jumpAction.canceled -= OnJumpStop;
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
     }
 
     void OnJumpStart(InputAction.CallbackContext callbackContext)
@@ -77,7 +76,9 @@ public class GavityManager : MonoBehaviour
     {
         playerControler.enabled = false;
         Time.timeScale = 0.1f;
+
         gravityChanger.gameObject.SetActive(true);
+
         gravityDisabler.DisableGravity();
     }
 
@@ -85,9 +86,13 @@ public class GavityManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         playerControler.enabled = true;
+
         gravityDisabler.EnableGravity();
+
         Vector2 dir = gravityChanger.CurrentDirection.Direction;
         Physics2D.gravity = dir * gravityStrength;
-        gravityChanger.gameObject.SetActive(false);
+		GravityRight = new(-dir.y, dir.x);
+
+		gravityChanger.gameObject.SetActive(false);
     }
 }
