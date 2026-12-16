@@ -7,12 +7,6 @@ public class RandomGravity : MonoBehaviour
     [SerializeField] float minTime = 1;
     [SerializeField] float maxStrength = 9.8f;
     [SerializeField] float minStrength = 9.8f;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
     // Update is called once per frame
     void Update()
     {
