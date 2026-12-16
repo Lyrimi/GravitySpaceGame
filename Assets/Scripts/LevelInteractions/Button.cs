@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -69,10 +70,13 @@ public class Button : Signal
         rb.MovePosition(newPos);
     }
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void OnCollisionStay2D(Collision2D collision)
     {
-        foreach (var item in collision.contacts)
+        List<ContactPoint2D> contacts = new();
+        collision.GetContacts(contacts);
+        foreach (var item in contacts)
         {
             if (Vector2.Dot(-item.normal.normalized, transform.up.normalized) > 0.6f)
             {

@@ -3679,7 +3679,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: d1582659ac3998f41874b34e783d5064, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -3722,7 +3722,7 @@ Rigidbody2D:
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: d1582659ac3998f41874b34e783d5064, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -3802,7 +3802,7 @@ Transform:
   m_GameObject: {fileID: 458381890}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -2, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3820,8 +3820,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 377f0967afbe2484fa55b7d79387e43c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerControler
-  acceleration: 60
-  maxSpeed: 3
+  acceleration: 120
+  maxSpeed: 6
+  friction: 24
   rotationSpeed: 540
 --- !u!1001 &489247928
 PrefabInstance:
@@ -4780,7 +4781,7 @@ Transform:
   m_GameObject: {fileID: 605017795}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.5, y: -2.5, z: 0}
+  m_LocalPosition: {x: 1.5, y: -2.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5341,7 +5342,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12490,7 +12491,7 @@ Tilemap:
     m_Data: {fileID: 2146523761, guid: 6704e248fc971064aaf7663d8a72ecee, type: 3}
   - serializedVersion: 2
     m_RefCount: 0
-    m_Data: {fileID: 1467740339, guid: 6704e248fc971064aaf7663d8a72ecee, type: 3}
+    m_Data: {fileID: 1315079137, guid: 6704e248fc971064aaf7663d8a72ecee, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 88
