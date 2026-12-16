@@ -74,7 +74,7 @@ public class Button : Signal
     {
         foreach (var item in collision.contacts)
         {
-            if (Vector2.Dot(-item.normal.normalized, transform.up.normalized) > 0.8f)
+            if (Vector2.Dot(-item.normal.normalized, transform.up.normalized) > 0.6f)
             {
                 framePressCount = pressMommentum;
             }
