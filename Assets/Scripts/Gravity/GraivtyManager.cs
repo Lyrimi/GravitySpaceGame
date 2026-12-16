@@ -3,7 +3,20 @@ using UnityEngine.InputSystem;
 
 public class GavityManager : MonoBehaviour
 {
-    public static Vector2 GravityRight { get; private set; }
+    static Vector2 _gravityDir;
+	public static Vector2 GravityDir 
+        {
+            get
+            {
+                return _gravityDir;
+            }
+            private set
+            {
+                _gravityDir = value;
+                GravityRight = new(-value.y, value.x);
+		    }
+        }
+	public static Vector2 GravityRight { get; private set; }
 
     private InputAction jumpAction;
 
@@ -21,8 +34,7 @@ public class GavityManager : MonoBehaviour
 
 	void Awake()
     {
-		Vector2 gravNormal = Physics2D.gravity.normalized;
-		GravityRight = new(-gravNormal.y, gravNormal.x);
+		GravityDir = Physics2D.gravity.normalized;
 	}
 
 	// Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -89,9 +101,8 @@ public class GavityManager : MonoBehaviour
 
         gravityDisabler.EnableGravity();
 
-        Vector2 dir = gravityChanger.CurrentDirection.Direction;
-        Physics2D.gravity = dir * gravityStrength;
-		GravityRight = new(-dir.y, dir.x);
+        GravityDir = gravityChanger.CurrentDirection.Direction;
+        Physics2D.gravity = GravityDir * gravityStrength;
 
 		gravityChanger.gameObject.SetActive(false);
     }
